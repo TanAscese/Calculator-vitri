@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Vitro</string>
+    <string name="app_name">Calculator</string>
     <string name="tab_calculator">Calculator</string>
     <string name="tab_converter">Converter</string>
     <string name="history_title">History</string>
